@@ -10,8 +10,8 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 
 ## 📅 Progress
 
-- [x] Day 01
-- [x] Day 02 
+- [x] Day 01 – What is an AI agent? ([notes](daily/day01.md))
+- [x] Day 02
 - [x] Day 03
 - [ ] Day 04
 - [ ] Day 05
