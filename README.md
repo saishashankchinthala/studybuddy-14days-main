@@ -14,7 +14,7 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 - [x] Day 02 - First LLM call with Langchain and Groq ([notes](daily/day02.md))
 - [x] Day 03 - Comparing models ([notes](daily/day03.md))
 - [X] Day 04 - Prompt templates and chains ([notes](daily/day04.md))
-- [ ] Day 05
+- [X] Day 05 - Flash card & interactive quiz ([notes](daily/day05.md))
 - [ ] Day 06
 - [ ] Day 07
 - [ ] Day 08
