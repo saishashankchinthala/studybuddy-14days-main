@@ -6,9 +6,6 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 
 [Open StudyBuddy](https://examstudybuddy.streamlit.app/)
 
-## Screenshot
-
-![StudyBuddy app](docs/studybuddy-app.png)
 
 ## Run it
 
@@ -31,7 +28,7 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 - [X] Day 04 - Prompt templates and chains ([notes](daily/day04.md))
 - [X] Day 05 - Flash card & interactive quiz ([notes](daily/day05.md))
 - [X] Day 06 - Chatbot memory and testing ([notes](daily/day06.md))
-- [ ] Day 07
+- [x] Day 07 - Created Studybuddy app and deployed (URL in [notes](README.md))
 - [ ] Day 08
 - [ ] Day 09
 - [ ] Day 10
