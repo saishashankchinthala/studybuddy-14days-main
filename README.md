@@ -2,6 +2,17 @@
 
 StudyBuddy will become an AI agent that helps me study Artificial Intelligence and Machine Learning. It will answer my questions from public learning material (Google's ML Crash Course, the scikit-learn guide and more), use tools, remember what I have studied, and quiz me, growing a little each day over the 14-Day AI Agent Challenge by Indian Data Club.
 
+## Screenshot
+
+![StudyBuddy app](docs/studybuddy-app.png)
+
+## Run it
+
+1. Create and activate a virtual environment.
+2. Run `pip install -r requirements.txt`.
+3. Copy `.env.example` to `.env` and add `GROQ_API_KEY`.
+4. Run `streamlit run app.py`.
+
 ## 🎯 Goals
 
 - Understand how AI agents work by building one.
