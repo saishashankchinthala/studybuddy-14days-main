@@ -2,6 +2,10 @@
 
 StudyBuddy will become an AI agent that helps me study Artificial Intelligence and Machine Learning. It will answer my questions from public learning material (Google's ML Crash Course, the scikit-learn guide and more), use tools, remember what I have studied, and quiz me, growing a little each day over the 14-Day AI Agent Challenge by Indian Data Club.
 
+## Live app
+
+[Open StudyBuddy](https://examstudybuddy.streamlit.app/)
+
 ## Screenshot
 
 ![StudyBuddy app](docs/studybuddy-app.png)
