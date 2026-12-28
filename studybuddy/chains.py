@@ -29,6 +29,24 @@ study_chain = (
     | StrOutputParser()
 )
 
+summarise_chain = (
+    ChatPromptTemplate.from_template(
+        "Summarise for a beginner in 5 bullets:\n\n{text}"
+    )
+    | llm
+    | StrOutputParser()
+)
+
+
+def summarise_docs(docs, max_chunks: int = 20) -> str:
+    selected_docs = docs[:max_chunks]
+    # Map each document to a summary, then reduce those summaries into one.
+    summaries = summarise_chain.batch(
+        [{"text": doc.page_content} for doc in selected_docs],
+        config={"max_concurrency": 5},
+    )
+    return summarise_chain.invoke({"text": "\n\n".join(summaries)})
+
 
 def make_flashcards(topic: str, n: int = 5) -> FlashcardSet:
     structured_llm = get_llm().with_structured_output(FlashcardSet)

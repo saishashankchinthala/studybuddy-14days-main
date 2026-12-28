@@ -11,7 +11,8 @@ if not os.environ.get("GROQ_API_KEY"):
         os.environ["GROQ_API_KEY"] = cloud_api_key
 
 from studybuddy.chat import chat, new_history
-from studybuddy.chains import make_flashcards, study_chain
+from studybuddy.chains import make_flashcards, study_chain, summarise_docs
+from studybuddy.loaders import load_all
 
 
 st.set_page_config(page_title="StudyBuddy", page_icon="🤖")
@@ -59,6 +60,19 @@ if st.sidebar.button("Flashcards"):
         except Exception as exc:
             st.error(str(exc))
 
+if st.sidebar.button("Summarise my notes"):
+    try:
+        with st.spinner("Summarising your notes..."):
+            docs = load_all("data")
+            result = summarise_docs(docs)
+        st.session_state.tool_output = {
+            "type": "summary",
+            "text": result,
+            "count": min(len(docs), 20),
+        }
+    except Exception as exc:
+        st.error(str(exc))
+
 tool_output = st.session_state.tool_output
 if tool_output:
     if tool_output["type"] == "explain":
@@ -69,6 +83,12 @@ if tool_output:
         for card in tool_output["cards"]:
             with st.expander(card.question):
                 st.write(card.answer)
+    elif tool_output["type"] == "summary":
+        st.subheader("Summary of my notes")
+        st.write(tool_output["text"])
+        st.caption(
+            f"{tool_output['count']} pages/sections summarised (at most 20)."
+        )
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):

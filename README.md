@@ -29,7 +29,7 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 - [X] Day 05 - Flash card & interactive quiz ([notes](daily/day05.md))
 - [X] Day 06 - Chatbot memory and testing ([notes](daily/day06.md))
 - [x] Day 07 - Created Studybuddy app and deployed (URL in [notes](README.md))
-- [ ] Day 08
+- [x] Day 08 - Added summarize tools ([notes](daily/day08.md))
 - [ ] Day 09
 - [ ] Day 10
 - [ ] Day 11

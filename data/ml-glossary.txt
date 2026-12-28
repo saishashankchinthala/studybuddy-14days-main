@@ -1,0 +1,15 @@
+AI: A field focused on building systems that perform tasks associated with human intelligence.
+Machine learning: A way to build systems that learn patterns from examples instead of following only hand-written rules.
+Model: A learned system that uses patterns from its training to make predictions or generate outputs.
+Training data: Examples used to teach a machine-learning model.
+Inference: Using a trained model to produce an answer, prediction, or other output.
+Token: A chunk of text, such as a word or part of a word, processed by a language model.
+Context window: The amount of text a language model can consider at one time.
+Prompt: The instructions or input given to a language model.
+Embedding: A list of numbers representing the meaning or features of text or another item.
+Vector search: Finding items with embeddings that are numerically similar to a query.
+Neural network: A model made of connected layers that learn patterns from data.
+Parameter: A value inside a model that is adjusted during training.
+Overfitting: When a model learns its training examples too closely and performs poorly on new examples.
+Evaluation: Measuring how well a model performs on examples or tasks.
+Hallucination: An output that sounds plausible but contains unsupported or incorrect information.
