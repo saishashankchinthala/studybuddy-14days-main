@@ -14,6 +14,8 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 3. Copy `.env.example` to `.env` and add `GROQ_API_KEY`.
 4. Run `streamlit run app.py`.
 
+For the knowledge base experiments (Day 9 onward), install pip install -r requirements-kb.txt instead.
+
 ## 🎯 Goals
 
 - Understand how AI agents work by building one.
@@ -30,7 +32,7 @@ StudyBuddy will become an AI agent that helps me study Artificial Intelligence a
 - [X] Day 06 - Chatbot memory and testing ([notes](daily/day06.md))
 - [x] Day 07 - Created Studybuddy app and deployed (URL in [notes](README.md))
 - [x] Day 08 - Added summarize tools ([notes](daily/day08.md))
-- [ ] Day 09
+- [x] Day 09 - Splitting the chunks and cosine similarity. ([notes](daily/day09.md))
 - [ ] Day 10
 - [ ] Day 11
 - [ ] Day 12

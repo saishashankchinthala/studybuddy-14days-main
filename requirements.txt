@@ -5,3 +5,5 @@ streamlit
 langchain-community
 pypdf
 beautifulsoup4
+langchain-text-splitters
+numpy
